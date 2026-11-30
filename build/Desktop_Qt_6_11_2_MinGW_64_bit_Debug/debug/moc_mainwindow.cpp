@@ -39,22 +39,40 @@ template <> constexpr inline auto MainWindow::qt_create_metaobjectdata<qt_meta_t
     namespace QMC = QtMocConstants;
     QtMocHelpers::StringRefStorage qt_stringData {
         "MainWindow",
-        "openFile",
+        "onOpenImage",
         "",
-        "saveFile",
-        "undoAction",
-        "zoomAction"
+        "onSaveAs",
+        "onZoomIn",
+        "onZoomOut",
+        "onActualSize",
+        "onFitToWindow",
+        "onRotateLeft",
+        "onRotateRight",
+        "onRotateCustom",
+        "onRestoreOriginal"
     };
 
     QtMocHelpers::UintData qt_methods {
-        // Slot 'openFile'
+        // Slot 'onOpenImage'
         QtMocHelpers::SlotData<void()>(1, 2, QMC::AccessPrivate, QMetaType::Void),
-        // Slot 'saveFile'
+        // Slot 'onSaveAs'
         QtMocHelpers::SlotData<void()>(3, 2, QMC::AccessPrivate, QMetaType::Void),
-        // Slot 'undoAction'
+        // Slot 'onZoomIn'
         QtMocHelpers::SlotData<void()>(4, 2, QMC::AccessPrivate, QMetaType::Void),
-        // Slot 'zoomAction'
+        // Slot 'onZoomOut'
         QtMocHelpers::SlotData<void()>(5, 2, QMC::AccessPrivate, QMetaType::Void),
+        // Slot 'onActualSize'
+        QtMocHelpers::SlotData<void()>(6, 2, QMC::AccessPrivate, QMetaType::Void),
+        // Slot 'onFitToWindow'
+        QtMocHelpers::SlotData<void()>(7, 2, QMC::AccessPrivate, QMetaType::Void),
+        // Slot 'onRotateLeft'
+        QtMocHelpers::SlotData<void()>(8, 2, QMC::AccessPrivate, QMetaType::Void),
+        // Slot 'onRotateRight'
+        QtMocHelpers::SlotData<void()>(9, 2, QMC::AccessPrivate, QMetaType::Void),
+        // Slot 'onRotateCustom'
+        QtMocHelpers::SlotData<void()>(10, 2, QMC::AccessPrivate, QMetaType::Void),
+        // Slot 'onRestoreOriginal'
+        QtMocHelpers::SlotData<void()>(11, 2, QMC::AccessPrivate, QMetaType::Void),
     };
     QtMocHelpers::UintData qt_properties {
     };
@@ -78,10 +96,16 @@ void MainWindow::qt_static_metacall(QObject *_o, QMetaObject::Call _c, int _id, 
     auto *_t = static_cast<MainWindow *>(_o);
     if (_c == QMetaObject::InvokeMetaMethod) {
         switch (_id) {
-        case 0: _t->openFile(); break;
-        case 1: _t->saveFile(); break;
-        case 2: _t->undoAction(); break;
-        case 3: _t->zoomAction(); break;
+        case 0: _t->onOpenImage(); break;
+        case 1: _t->onSaveAs(); break;
+        case 2: _t->onZoomIn(); break;
+        case 3: _t->onZoomOut(); break;
+        case 4: _t->onActualSize(); break;
+        case 5: _t->onFitToWindow(); break;
+        case 6: _t->onRotateLeft(); break;
+        case 7: _t->onRotateRight(); break;
+        case 8: _t->onRotateCustom(); break;
+        case 9: _t->onRestoreOriginal(); break;
         default: ;
         }
     }
@@ -107,14 +131,14 @@ int MainWindow::qt_metacall(QMetaObject::Call _c, int _id, void **_a)
     if (_id < 0)
         return _id;
     if (_c == QMetaObject::InvokeMetaMethod) {
-        if (_id < 4)
+        if (_id < 10)
             qt_static_metacall(this, _c, _id, _a);
-        _id -= 4;
+        _id -= 10;
     }
     if (_c == QMetaObject::RegisterMethodArgumentMetaType) {
-        if (_id < 4)
+        if (_id < 10)
             *reinterpret_cast<QMetaType *>(_a[0]) = QMetaType();
-        _id -= 4;
+        _id -= 10;
     }
     return _id;
 }
